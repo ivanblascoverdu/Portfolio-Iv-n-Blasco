@@ -1,0 +1,150 @@
+.workHero {
+    padding: var(--space-9) 0 var(--space-7);
+}
+
+.workHero h1 {
+    margin-bottom: var(--space-4);
+}
+
+.workHero>div>p {
+    font-size: 18px;
+    max-width: 600px;
+    color: var(--text-secondary);
+}
+
+.sectionLabel {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: var(--space-3);
+}
+
+.projectsSection {
+    padding-bottom: var(--space-9);
+}
+
+.projectsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.projectRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    background: var(--bg-surface);
+    transition: all var(--transition-base);
+}
+
+.projectRow:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .projectRow {
+        grid-template-columns: 1fr;
+    }
+}
+
+.projectImage {
+    aspect-ratio: 16 / 10;
+    background: var(--bg-surface-hover);
+    overflow: hidden;
+    position: relative;
+}
+
+.projectImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.projectRow:hover .projectImg {
+    transform: scale(1.05);
+}
+
+.projectInfo {
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.projectTags {
+    display: flex;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-3);
+}
+
+.projectInfo h2 {
+    font-size: 1.5rem;
+    margin-bottom: var(--space-3);
+}
+
+.projectInfo>p {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-4);
+}
+
+.resultsRow {
+    display: flex;
+    gap: var(--space-5);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-4);
+}
+
+.resultItem {
+    text-align: left;
+}
+
+.resultValue {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.resultLabel {
+    font-size: 12px;
+    color: var(--text-tertiary);
+}
+
+.projectActions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-top: auto;
+}
+
+.projectLink {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--accent);
+}
+
+.externalLinks {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.extLink {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 3px 10px;
+    border-radius: var(--border-radius-full);
+    color: var(--accent);
+    background: var(--accent-light);
+}

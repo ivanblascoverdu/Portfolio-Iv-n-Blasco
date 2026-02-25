@@ -1,0 +1,295 @@
+.servicesHero {
+    padding: var(--space-9) 0 var(--space-7);
+}
+
+.servicesHero h1 {
+    margin-bottom: var(--space-4);
+}
+
+.servicesHero>div>p {
+    font-size: 18px;
+    max-width: 600px;
+    color: var(--text-secondary);
+}
+
+/* Phases */
+.phases {
+    padding: var(--space-7) 0 var(--space-9);
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 23px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--border);
+}
+
+@media (max-width: 640px) {
+    .timeline::before {
+        left: 19px;
+    }
+}
+
+.phaseItem {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: var(--space-5);
+    position: relative;
+}
+
+@media (max-width: 640px) {
+    .phaseItem {
+        grid-template-columns: 40px 1fr;
+        gap: var(--space-4);
+    }
+}
+
+.phaseNumber {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--accent-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: var(--font-mono);
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 640px) {
+    .phaseNumber {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+    }
+}
+
+.phaseContent {
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius-lg);
+    background: var(--bg-surface);
+    transition: all var(--transition-base);
+    overflow: hidden;
+}
+
+.phaseContent:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+.phaseContent.phaseOpen {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+/* Clickable header */
+.phaseHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: var(--space-5) var(--space-6);
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    color: inherit;
+    font: inherit;
+}
+
+.phaseHeader h3 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.phaseChevron {
+    font-size: 1.25rem;
+    color: var(--text-tertiary);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    flex-shrink: 0;
+    margin-left: var(--space-3);
+}
+
+.chevronOpen {
+    transform: rotate(180deg);
+    color: var(--accent);
+}
+
+/* Collapse animation */
+.phaseCollapse {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.phaseCollapseOpen {
+    max-height: 500px;
+}
+
+.phaseCollapseInner {
+    padding: 0 var(--space-6) var(--space-5);
+}
+
+.phaseObjective {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-4);
+}
+
+.phaseDetails {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+    margin-top: var(--space-4);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+    .phaseDetails {
+        grid-template-columns: 1fr;
+    }
+}
+
+.phaseDetailLabel {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-tertiary);
+    margin-bottom: var(--space-1);
+}
+
+.phaseDetailValue {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.phaseDeliverables {
+    margin: 0;
+    padding: 0;
+}
+
+.phaseDeliverables li {
+    font-size: 14px;
+    color: var(--text-secondary);
+    padding-left: 16px;
+    position: relative;
+    margin-bottom: 4px;
+}
+
+.phaseDeliverables li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 12px;
+}
+
+/* Pricing */
+.pricing {
+    padding: var(--space-9) 0;
+    background: var(--bg-surface);
+}
+
+.pricingGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+}
+
+@media (max-width: 768px) {
+    .pricingGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pricingCard {
+    padding: var(--space-6);
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius-lg);
+    background: var(--bg-primary);
+    transition: all var(--transition-base);
+}
+
+.pricingCard:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+.pricingCard.featured {
+    border-color: var(--accent);
+    position: relative;
+}
+
+.pricingCard h3 {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-2);
+}
+
+.pricingCard>p {
+    font-size: 14px;
+    margin-bottom: var(--space-4);
+}
+
+.pricingPrice {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--space-4);
+}
+
+.pricingPrice span {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-tertiary);
+}
+
+.pricingFeatures {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    margin-bottom: var(--space-5);
+}
+
+.pricingFeatures li {
+    font-size: 14px;
+    color: var(--text-secondary);
+    padding-left: 20px;
+    position: relative;
+}
+
+.pricingFeatures li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--success);
+    font-weight: 700;
+}
+
+.sectionHeader {
+    margin-bottom: var(--space-7);
+}
+
+.sectionLabel {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: var(--space-3);
+}

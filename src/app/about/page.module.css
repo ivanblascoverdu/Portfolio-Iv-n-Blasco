@@ -1,0 +1,132 @@
+.aboutHero {
+    padding: var(--space-9) 0 var(--space-7);
+}
+
+.sectionLabel {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: var(--space-3);
+}
+
+.aboutGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+    align-items: start;
+}
+
+@media (max-width: 768px) {
+    .aboutGrid {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+}
+
+.aboutContent h1 {
+    margin-bottom: var(--space-5);
+}
+
+.aboutContent p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: var(--space-4);
+}
+
+.aboutPhoto {
+    aspect-ratio: 4 / 5;
+    background: var(--bg-surface-hover);
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    opacity: 0.3;
+}
+
+/* Values */
+.values {
+    padding: var(--space-9) 0;
+    background: var(--bg-surface);
+}
+
+.valuesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+}
+
+@media (max-width: 768px) {
+    .valuesGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.valueCard {
+    padding: var(--space-6);
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius-lg);
+    background: var(--bg-primary);
+    transition: all var(--transition-base);
+}
+
+.valueCard:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+.valueIcon {
+    font-size: 28px;
+    margin-bottom: var(--space-4);
+}
+
+.valueCard h3 {
+    font-size: 1.125rem;
+    margin-bottom: var(--space-2);
+}
+
+.valueCard p {
+    font-size: 14px;
+}
+
+/* Stack */
+.stack {
+    padding: var(--space-9) 0;
+}
+
+.stackGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-5);
+}
+
+.stackCategory h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--space-3);
+}
+
+.stackList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.stackItem {
+    font-size: 14px;
+    color: var(--text-secondary);
+    padding: var(--space-2) var(--space-3);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius-sm);
+}
+
+.sectionHeader {
+    margin-bottom: var(--space-7);
+}

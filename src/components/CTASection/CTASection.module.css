@@ -1,0 +1,23 @@
+.ctaSection {
+    background: var(--bg-surface);
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: var(--space-9) 0;
+}
+
+.ctaSection h2 {
+    margin-bottom: var(--space-4);
+}
+
+.ctaSection p {
+    margin: 0 auto var(--space-6);
+    max-width: 500px;
+    color: var(--text-secondary);
+}
+
+.ctaButtons {
+    display: flex;
+    gap: var(--space-4);
+    justify-content: center;
+    flex-wrap: wrap;
+}
