@@ -1,6 +1,4 @@
-# 🚀 Portfolio Profesional B2B
-
-Un "escaparate digital" de alto rendimiento diseñado para ofrecer servicios de desarrollo web y diseño a empresas (B2B). Construido con las últimas tecnologías web para asegurar máxima velocidad, accesibilidad y una estética premium.
+# 🚀 Portfolio
 
 ## ✨ Características Principales
 
