@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Portfolio Profesional B2B
 
-## Getting Started
+Un "escaparate digital" de alto rendimiento diseñado para ofrecer servicios de desarrollo web y diseño a empresas (B2B). Construido con las últimas tecnologías web para asegurar máxima velocidad, accesibilidad y una estética premium.
 
-First, run the development server:
+## ✨ Características Principales
+
+- **Arquitectura Moderna:** Desarrollado con Next.js (App Router) y React.
+- **Rendimiento Extremo:** Optimización de Core Web Vitals, carga rápida y SSR/SSG.
+- **Diseño Premium:** Sistema de diseño con variables CSS, tipografía cuidada (Inter/Geist) y paleta de colores adaptable (Modo Claro/Oscuro).
+- **SEO Optimizado:** Metadatos estructurados, sitemap automático y jerarquía de contenido semántica.
+- **Interacciones Fluidas:** Animaciones sutiles, revelado al hacer scroll y cursor personalizado.
+- **Gestión de Casos de Estudio:** Estructura de proyectos diseñada para demostrar resultados reales y medibles.
+
+## 🛠 Stack Tecnológico
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Biblioteca UI:** [React](https://reactjs.org/)
+- **Estilos:** Vanilla CSS (CSS Modules & Variables)
+- **Lenguaje:** TypeScript
+- **Linter & Formatter:** ESLint
+
+## 📂 Estructura del Proyecto
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+├── src/
+│   ├── app/                # Rutas de la aplicación (Home, /work, /services, /about, /contact)
+│   ├── components/         # Componentes UI reutilizables (Navbar, Footer, CTASection, CustomCursor)
+│   ├── context/            # Estados globales (ej. LanguageContext para i18n)
+│   ├── data/               # Datos estáticos (ej. projects.ts)
+│   ├── hooks/              # Custom React hooks
+│   ├── i18n/               # Configuración de internacionalización
+│   └── lib/                # Utilidades generales
+├── public/                 # Assets crudos (imágenes, fuentes, favicons)
+└── BLUEPRINT.md            # Documentación exhaustiva sobre la metodología y negocio
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Instalación y Desarrollo Local
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/tu-usuario/porfolio.git
+   cd porfolio
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Instalar dependencias:**
+   ```bash
+   npm install
+   ```
 
-## Learn More
+3. **Iniciar el servidor de desarrollo:**
+   ```bash
+   npm run dev
+   ```
+   Abre [http://localhost:3000](http://localhost:3000) en tu navegador para ver el resultado.
 
-To learn more about Next.js, take a look at the following resources:
+## 📈 Metodología de Trabajo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+El proyecto sigue una estructura de desarrollo B2B definida en 6 fases:
+1. **Discovery:** Entendimiento del negocio y usuarios.
+2. **Strategy:** Definición de arquitectura y flujos.
+3. **Design:** Creación del sistema de diseño visual.
+4. **Development:** Construcción de la aplicación.
+5. **Launch:** Despliegue en producción.
+6. **Optimization:** Monitoreo y mejora continua.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Diseñado y desarrollado para convertir visitantes en clientes.*
